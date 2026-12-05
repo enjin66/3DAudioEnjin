@@ -1,0 +1,4 @@
+notes/
+*.wav
+*.wav.json
+__pycache__/
