@@ -2,7 +2,7 @@
 
 https://github.com/user-attachments/assets/682345e2-092b-4887-85f8-8c78065aef34
 
-Watch with headphones on. Full-quality copy: [3DAudioEnjin_demo_30s.mp4](https://github.com/enjin66/3DAudioEnjin/releases/download/v0.3.0/3DAudioEnjin_demo_30s.mp4)
+Put on headphones and unmute the player (GitHub starts it muted). Full-quality copy: [3DAudioEnjin_demo_30s.mp4](https://github.com/enjin66/3DAudioEnjin/releases/download/v0.3.0/3DAudioEnjin_demo_30s.mp4)
 
 A Roblox ModuleScript for approximate 3D headphone audio, built on Roblox's newer Audio API (`AudioPlayer`, `AudioEmitter`, `AudioListener`). It runs in a LocalScript on each player's device and only changes what that player hears. It does not work with the legacy `Sound` object.
 
