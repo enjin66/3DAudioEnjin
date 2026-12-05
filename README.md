@@ -1,6 +1,6 @@
 # 3DAudioEnjin
 
-https://github.com/user-attachments/assets/682345e2-092b-4887-85f8-8c78065aef34
+https://github.com/user-attachments/assets/8b04a61e-373f-4d22-8311-483fc35e6590
 
 Put on headphones and unmute the player (GitHub starts it muted). Full-quality copy: [3DAudioEnjin_demo_30s.mp4](https://github.com/enjin66/3DAudioEnjin/releases/download/v0.3.0/3DAudioEnjin_demo_30s.mp4)
 
